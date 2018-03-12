@@ -1,1 +1,1 @@
-Welcome to the unity wiki!
+> [MoveObjectByPoint](https://github.com/Mercurs/unity/wiki/MoveObjectByPoint)
